@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="game.css">
+</head>
+<body>
+    <div class="button">
+<button class="choice" data-choice="rock">
+    <img src="rock.png" alt="Rock"> 
+</button>
+
+<button class="choice" data-choice="paper">
+    <img src="paper.png" alt="Paper">
+</button>
+
+<button class="choice" data-choice="scissors">
+    <img src="scissors.png" alt="Scissors">
+</button>
+    </div>
+    <h1 style="text-align: center; color: aliceblue;">Score: <span id="score">0</span></h1>
+    <div class="result">
+        <p id="result-text" style="text-align: center; color: aliceblue;"></p>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
