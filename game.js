@@ -7,13 +7,11 @@ const buttons = document.querySelectorAll(".choice");
 const scoreDisplay = document.querySelector("#score");
 const resultText = document.querySelector("#result-text");
 
-// Computer's random choice
 function computerPlay() {
     const randomIndex = Math.floor(Math.random() * 3);
     return choices[randomIndex];
 }
 
-// Game logic
 function playGame(playerChoice) {
 
     const computerChoice = computerPlay();

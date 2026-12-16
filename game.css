@@ -1,25 +1,91 @@
-body{
-    background-color: black;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-.button {
-    display:flex;
-    flex-direction: row;
-    justify-content: center;
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #172554, #312e81);
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
     align-items: center;
-
- .choice {
-    margin-top: 20px;
-    display:flex;
-    flex-direction: row;
     justify-content: center;
-    align-items: center;
-    background-color: black;
+    gap: 35px;
     color: white;
-    border: 2px solid white;
-    padding: 10px 20px;
-    font-size: 16px;
-    cursor: pointer;
-    height: 150px;
+}
+
+/* Game buttons */
+.button {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.choice {
     width: 150px;
- } 
+    height: 150px;
+    background: white;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.choice img {
+    width: 80%;
+    height: 80%;
+    object-fit: contain;
+}
+
+.choice:hover {
+    transform: translateY(-8px);
+    background: #dbeafe;
+}
+
+/* Score */
+h1 {
+    font-size: 30px;
+    background: rgba(255,255,255,0.1);
+    padding: 15px 30px;
+    border-radius: 10px;
+}
+
+/* Result */
+.result {
+    width: 350px;
+    min-height: 80px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+#result-text {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Mobile */
+@media (max-width: 550px) {
+    .button {
+        gap: 12px;
+    }
+
+    .choice {
+        width: 100px;
+        height: 100px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    .result {
+        width: 85%;
+    }
+}
